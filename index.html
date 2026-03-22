@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fermah Jump</title>
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <link rel="stylesheet" href="style.css" />
+  <!-- Google Font: Outfit for a modern, clean Web3 feel -->
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;900&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ───────────────────────────── START SCREEN ───────────────────────────── -->
+  <div id="start-screen" class="overlay">
+    <div class="overlay-card">
+      <!-- Animated logo -->
+      <div class="logo-bounce">
+        <img src="fermah-logo.png" alt="Fermah Logo" class="title-logo" id="title-logo" />
+      </div>
+
+      <h1 class="game-title">FERMAH<br /><span class="title-accent">JUMP</span></h1>
+      <p class="subtitle">Prove your worth on-chain — one leap at a time.</p>
+
+      <!-- Controls hint -->
+      <div class="controls-hint">
+        <span>⬅ A</span><span class="divider">|</span><span>D ➡</span>
+        <span class="hint-label">to move</span>
+      </div>
+
+      <button id="start-btn"  class="cta-btn" aria-label="Start game">Click to Start</button>
+      <button id="mute-btn"   class="mute-btn" aria-label="Toggle sound" title="Toggle sound">🔊</button>
+    </div>
+
+    <!-- Decorative floating nodes -->
+    <div class="node n1"></div>
+    <div class="node n2"></div>
+    <div class="node n3"></div>
+    <div class="node n4"></div>
+  </div>
+
+  <!-- ───────────────────────────── GAME CANVAS ───────────────────────────── -->
+  <canvas id="gameCanvas"></canvas>
+
+  <!-- Brand link – top-left, always visible above canvas -->
+  <a id="brand-link" href="https://x.com/fermah_xyz" target="_blank" rel="noopener noreferrer">
+    Fermah
+  </a>
+
+  <!-- ───────────────────────────── GAME OVER SCREEN ─────────────────────── -->
+  <div id="gameover-screen" class="overlay hidden">
+    <div class="overlay-card">
+      <h2 class="gameover-title">GAME OVER</h2>
+      <p class="gameover-sub">Height reached</p>
+      <p class="final-score" id="final-score">0</p>
+      <button id="restart-btn" class="cta-btn" aria-label="Restart game">Play Again</button>
+      <button id="menu-btn"    class="cta-btn cta-secondary" aria-label="Main menu">Main Menu</button>
+    </div>
+
+    <div class="node n1"></div>
+    <div class="node n3"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
